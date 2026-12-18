@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Get cashback on purchases you already make</title>
+<meta name="claude:search" content="A one-page referral landing page explaining how the Fluz cashback app works: buy a gift card for the store you are shopping at, pay with it, and earn cashback. Includes a four-step receipt-style walkthrough, short FAQ, a referral disclosure and a sign-up button. Similar to a cashback app invite page.">
+<style>
+:root{
+  --bg:#EEF3F1; --surface:#FFFFFF; --ink:#13231F; --muted:#4A5E58; --line:#C9D6D1; --accent:#0B6B5C; --accent-ink:#FFFFFF;
+  box-sizing:border-box; padding-top:env(safe-area-inset-top,0px); padding-bottom:env(safe-area-inset-bottom,0px);
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){--bg:#0E1815; --surface:#16241F; --ink:#E8F1EE; --muted:#9DB3AC; --line:#2C423B; --accent:#4FD1B5; --accent-ink:#06201A;}
+}
+:root[data-theme="dark"]{--bg:#0E1815; --surface:#16241F; --ink:#E8F1EE; --muted:#9DB3AC; --line:#2C423B; --accent:#4FD1B5; --accent-ink:#06201A;}
+*,*::before,*::after{box-sizing:inherit}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+main{max-width:640px;margin:0 auto;padding:40px 20px 56px}
+h1{font:700 clamp(2rem,8vw,2.9rem)/1.1 Georgia,"Iowan Old Style","Times New Roman",serif;margin:0 0 16px;letter-spacing:-.01em}
+h2{font:700 1.5rem/1.2 Georgia,"Iowan Old Style",serif;margin:48px 0 14px}
+p{margin:0 0 14px;color:var(--muted);max-width:60ch}
+.lead{font-size:1.1rem;color:var(--ink)}
+.btn{display:inline-block;background:var(--accent);color:var(--accent-ink);text-decoration:none;font-weight:700;padding:15px 26px;border-radius:10px;margin:8px 0 6px}
+.btn:focus-visible,a:focus-visible,summary:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+.note{font-size:.88rem}
+.receipt{background:var(--surface);border:1px solid var(--line);border-radius:4px 4px 0 0;padding:22px 20px 26px;margin:28px 0 0;position:relative;
+  -webkit-mask:conic-gradient(from -45deg at bottom,#0000,#000 1deg 89deg,#0000 90deg) 50%/14px 100%;mask:conic-gradient(from -45deg at bottom,#0000,#000 1deg 89deg,#0000 90deg) 50%/14px 100%}
+.receipt h3{margin:0 0 12px;font:600 .95rem/1.2 ui-monospace,Menlo,Consolas,monospace;color:var(--muted);border-bottom:1px dashed var(--line);padding-bottom:12px}
+ol{list-style:none;margin:0;padding:0;counter-reset:s}
+li{counter-increment:s;display:grid;grid-template-columns:28px 1fr;gap:10px;padding:10px 0;border-bottom:1px dashed var(--line)}
+li:last-child{border-bottom:0}
+li::before{content:counter(s);font:700 .9rem/1.8 ui-monospace,Menlo,Consolas,monospace;color:var(--accent)}
+li b{display:block;color:var(--ink)}
+li span{color:var(--muted);font-size:.95rem}
+.fit{padding-left:20px;margin:0;color:var(--muted)}
+.fit li{display:list-item;padding:3px 0;border:0}
+.fit li::before{content:none}
+details{border-top:1px solid var(--line);padding:14px 0}
+details:last-of-type{border-bottom:1px solid var(--line)}
+summary{cursor:pointer;font-weight:600;color:var(--ink)}
+details p{margin:10px 0 0}
+.disclose{margin-top:40px;padding:16px;border:1px solid var(--line);border-radius:8px;background:var(--surface);font-size:.9rem}
+.disclose p{margin:0;font-size:.9rem}
+</style>
+</head>
+<body>
+<main>
+  <h1>Earn cashback on things you already buy.</h1>
+  <p class="lead">Fluz gives you cashback when you pay with a gift card for the store you’re already shopping at. It takes about a minute to set up.</p>
+  <a class="btn" id="cta1" href="https://joinfluz.app.link/PHYZX5">Sign up with my invite link</a>
+  <p class="note">Free to join. Cashback rates vary by store and change over time.</p>
+
+  <div class="receipt" aria-label="How Fluz works">
+    <h3>HOW IT WORKS</h3>
+    <ol>
+      <li><div><b>Pick your store</b><span>Search the Fluz app for where you’re about to pay.</span></div></li>
+      <li><div><b>Buy that store’s gift card</b><span>Enter the exact amount of your purchase and pay with your own card or bank.</span></div></li>
+      <li><div><b>Pay with the gift card</b><span>Use it at checkout, online or in store where supported.</span></div></li>
+      <li><div><b>Collect your cashback</b><span>It shows up in your Fluz wallet. Spend it or withdraw it.</span></div></li>
+    </ol>
+  </div>
+
+  <h2>Good fit if you</h2>
+  <ul class="fit">
+    <li>Shop online or buy gift cards regularly</li>
+    <li>Spend on groceries, gas, food delivery or streaming</li>
+    <li>Want something simpler than coupons</li>
+  </ul>
+
+  <h2>Quick answers</h2>
+  <details><summary>Does it cost anything to join?</summary><p>No. Creating an account is free.</p></details>
+  <details><summary>How much cashback will I get?</summary><p>It depends on the store and current offers. The app shows the rate before you buy, so you always know up front.</p></details>
+  <details><summary>Does it work everywhere?</summary><p>Only where the store accepts its gift card. Check the store’s gift card rules and start with a small purchase to test it.</p></details>
+  <details><summary>Can I withdraw my cashback?</summary><p>Yes. Fluz lets you spend rewards in the app or withdraw to your bank once you reach its minimum. Any fees are shown before you confirm.</p></details>
+
+  <h2>Ready to try it?</h2>
+  <a class="btn" id="cta2" href="https://joinfluz.app.link/PHYZX5">Sign up with my invite link</a>
+
+  <div class="disclose">
+    <p><b>Disclosure:</b> I’m an independent Fluz user, not an employee. If you sign up through my link, I may earn a referral reward. Details and rates are set by Fluz and can change, so check the app for current terms.</p>
+  </div>
+</main>
+<script>
+// Replace this with your personal Fluz referral link
+var REF_LINK = "https://joinfluz.app.link/PHYZX5";
+["cta1","cta2"].forEach(function(id){var el=document.getElementById(id);if(el)el.href=REF_LINK;});
+</script>
+</body>
+</html>
